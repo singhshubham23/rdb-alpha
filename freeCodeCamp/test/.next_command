@@ -123,3 +123,4 @@ __vsc_original_prompt_command=${PROMPT_COMMAND:-}
 cd /workspace/project/freeCodeCamp
 pwd
 ls --color=auto
+cd freeCodeCamp
